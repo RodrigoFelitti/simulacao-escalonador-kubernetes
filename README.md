@@ -1,4 +1,4 @@
-# Escalonador de PODs — Trabalho I de Laboratório de SO
+# Simulação escalonador K8s
 
 Aluno: Rodrigo Felitti da Silva D'Ávila
 
